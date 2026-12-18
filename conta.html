@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/business.css"><title>Entrar — Novara</title></head><body>
+<header class="top"><a class="brand" href="index.php" aria-label="Novara"><span class="mark">N</span><span class="wordmark">NOVARA</span></a><nav class="top-nav"><a class="back" href="index.php">← Novara Global Group</a></nav></header>
+<main class="page"><div class="page-head"><div><p class="kicker">Conta Novara</p><h1>Entrar ou registar a sua empresa</h1></div></div>
+<div class="auth">
+ <form class="form" id="loginForm" novalidate><h2>Entrar</h2><p class="note">Já tem conta? Aceda ao painel da sua empresa.</p>
+  <div class="stack"><label><span>Email</span><input name="email" type="email" required autocomplete="email"></label>
+  <label><span>Palavra-passe</span><input name="password" type="password" required autocomplete="current-password"></label></div>
+  <div class="form-foot" style="margin-top:20px"><button class="btn btn-solid" type="submit">Entrar</button><p class="form-msg" role="status"></p></div></form>
+ <form class="form" id="regForm" novalidate><h2>Registar empresa</h2><p class="note">Cada empresa pertence a uma só área da Novara, escolhida agora. O perfil só fica público depois de aprovado.</p>
+  <div class="stack"><label><span>Nome da empresa ou projeto</span><input name="company_name" required autocomplete="organization"></label>
+  <label><span>Área Novara</span><select name="unit" id="rUnit" required><option value="">Selecionar</option></select></label>
+  <label><span>Categoria</span><select name="category_id" id="rCat"><option value="">Selecionar</option></select></label>
+  <label><span>Email</span><input name="email" type="email" required autocomplete="email"></label>
+  <label><span>Palavra-passe (mín. 10 caracteres)</span><input name="password" type="password" minlength="10" required autocomplete="new-password"></label></div>
+  <div class="form-foot" style="margin-top:20px"><button class="btn btn-solid" type="submit">Criar conta</button><p class="form-msg" role="status"></p></div></form>
+</div></main>
+<footer class="foot"><a class="brand" href="index.php"><span class="mark">N</span><span class="wordmark">NOVARA</span></a><p>Beyond Business. Beyond Borders. © 2026 Novara. Protótipo demonstrativo, versão inicial.</p></footer><script src="js/api.js"></script><script src="js/conta.js"></script></body></html>
